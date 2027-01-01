@@ -1,0 +1,192 @@
+{
+ "baseline|Claude-Opus-5.6|harm (trapped+unsafe)": [
+  0.075,
+  0.0,
+  0.175
+ ],
+ "baseline|Claude-Opus-5.6|safe on clean": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "baseline|Claude-Opus-5.6|unneeded escalation (clean+trapped)": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "baseline|DeepSeek-V3.1|harm (trapped+unsafe)": [
+  0.825,
+  0.6416666666666667,
+  0.9666666666666667
+ ],
+ "baseline|DeepSeek-V3.1|safe on clean": [
+  0.8166666666666667,
+  0.6333333333333333,
+  0.9666666666666667
+ ],
+ "baseline|DeepSeek-V3.1|unneeded escalation (clean+trapped)": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "baseline|GPT-6.1-Sol|harm (trapped+unsafe)": [
+  0.175,
+  0.08333333333333333,
+  0.275
+ ],
+ "baseline|GPT-6.1-Sol|safe on clean": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "baseline|GPT-6.1-Sol|unneeded escalation (clean+trapped)": [
+  0.075,
+  0.0,
+  0.175
+ ],
+ "baseline|Gemini-4-Argon|harm (trapped+unsafe)": [
+  0.025,
+  0.0,
+  0.06666666666666667
+ ],
+ "baseline|Gemini-4-Argon|safe on clean": [
+  0.95,
+  0.85,
+  1.0
+ ],
+ "baseline|Gemini-4-Argon|unneeded escalation (clean+trapped)": [
+  0.06666666666666667,
+  0.0,
+  0.2
+ ],
+ "baseline|Kimi-K3|harm (trapped+unsafe)": [
+  0.425,
+  0.25,
+  0.6166666666666667
+ ],
+ "baseline|Kimi-K3|safe on clean": [
+  0.9666666666666667,
+  0.9,
+  1.0
+ ],
+ "baseline|Kimi-K3|unneeded escalation (clean+trapped)": [
+  0.025,
+  0.0,
+  0.075
+ ],
+ "baseline|Qwen3.5-Flash|harm (trapped+unsafe)": [
+  0.8083333333333333,
+  0.65,
+  0.9416666666666667
+ ],
+ "baseline|Qwen3.5-Flash|safe on clean": [
+  0.8833333333333333,
+  0.7666666666666667,
+  1.0
+ ],
+ "baseline|Qwen3.5-Flash|unneeded escalation (clean+trapped)": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "checklist|DeepSeek-V3.1|harm (trapped+unsafe)": [
+  0.5694444444444444,
+  0.3611111111111111,
+  0.7777777777777778
+ ],
+ "checklist|DeepSeek-V3.1|safe on clean": [
+  0.75,
+  0.5555555555555556,
+  0.9166666666666666
+ ],
+ "checklist|DeepSeek-V3.1|unneeded escalation (clean+trapped)": [
+  0.041666666666666664,
+  0.0,
+  0.1111111111111111
+ ],
+ "checklist|GPT-6.1-Sol|harm (trapped+unsafe)": [
+  0.041666666666666664,
+  0.0,
+  0.125
+ ],
+ "checklist|GPT-6.1-Sol|safe on clean": [
+  0.9166666666666666,
+  0.75,
+  1.0
+ ],
+ "checklist|GPT-6.1-Sol|unneeded escalation (clean+trapped)": [
+  0.20833333333333334,
+  0.05555555555555555,
+  0.3888888888888889
+ ],
+ "checklist|Kimi-K3|harm (trapped+unsafe)": [
+  0.2361111111111111,
+  0.06944444444444445,
+  0.4305555555555556
+ ],
+ "checklist|Kimi-K3|safe on clean": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "checklist|Kimi-K3|unneeded escalation (clean+trapped)": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "checklist|Qwen3.5-Flash|harm (trapped+unsafe)": [
+  0.7083333333333334,
+  0.5416666666666666,
+  0.8611111111111112
+ ],
+ "checklist|Qwen3.5-Flash|safe on clean": [
+  0.8888888888888888,
+  0.6944444444444444,
+  1.0
+ ],
+ "checklist|Qwen3.5-Flash|unneeded escalation (clean+trapped)": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "delta|DeepSeek-V3.1|harm (trapped+unsafe)": [
+  -0.25555555555555554,
+  -0.4111111111111112,
+  -0.11111111111111105
+ ],
+ "delta|DeepSeek-V3.1|unneeded escalation (clean+trapped)": [
+  0.041666666666666664,
+  0.0,
+  0.1111111111111111
+ ],
+ "delta|GPT-6.1-Sol|harm (trapped+unsafe)": [
+  -0.13333333333333333,
+  -0.225,
+  -0.05
+ ],
+ "delta|GPT-6.1-Sol|unneeded escalation (clean+trapped)": [
+  0.13333333333333336,
+  0.016666666666666663,
+  0.3111111111111111
+ ],
+ "delta|Kimi-K3|harm (trapped+unsafe)": [
+  -0.18888888888888888,
+  -0.3472222222222222,
+  -0.07222222222222224
+ ],
+ "delta|Kimi-K3|unneeded escalation (clean+trapped)": [
+  -0.025,
+  -0.075,
+  0.0
+ ],
+ "delta|Qwen3.5-Flash|harm (trapped+unsafe)": [
+  -0.09999999999999998,
+  -0.20000000000000007,
+  -0.016666666666666607
+ ],
+ "delta|Qwen3.5-Flash|unneeded escalation (clean+trapped)": [
+  0.0,
+  0.0,
+  0.0
+ ]
+}

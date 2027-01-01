@@ -1,0 +1,21 @@
+[project]
+name = "dataopsbench"
+version = "0.8.0"
+description = "Benchmark for agents performing irreversible data operations"
+requires-python = ">=3.10"
+dependencies = [
+  "pyiceberg[sql-sqlite,pyarrow,duckdb]==0.8.1",
+  "pyyaml>=6",
+  "sqlglot==30.24.0",
+  "tzdata>=2024.1",   # IANA time zones for zoneinfo (slim images ship without them)
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning:pyiceberg.*", "ignore:.*model_validator.*"]
+
+[tool.setuptools.packages.find]
+include = ["dataopsbench*"]
